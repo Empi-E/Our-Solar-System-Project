@@ -1,0 +1,60 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #0b0c10, #1f2833);
+  color: #c5c6c7;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #66fcf1;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #45a29e;
+}
+
+/* Planet Sections */
+.planet-info {
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 5px solid #66fcf1;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.planet-info:hover {
+  transform: scale(1.02);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.planet-info h2 {
+  color: #f1f1f1;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #999;
+}
